@@ -1,0 +1,22 @@
+{
+    "version": "1.8",
+    "description": "Windows clipboard raw viewer by Peter Buettner.",
+    "homepage": "http://www.peterbuettner.de/develop/tools/clipview/",
+    "license": "Freeware",
+    "url": "http://www.peterbuettner.de/develop/tools/clipview/Clipview.zip",
+    "hash": "f7eddeea5a68084b5fa9e882be89237bd1113a586ee4b716cbdf6b7a6cf25101",
+    "bin": "ClipView.exe",
+    "shortcuts": [
+        [
+            "ClipView.exe",
+            "ClipView"
+        ]
+    ],
+    "checkver": {
+        "url": "http://www.peterbuettner.de/develop/tools/clipview/",
+        "regex": "Version\\s+([\\d.]+)"
+    },
+    "autoupdate": {
+        "url": "http://www.peterbuettner.de/develop/tools/clipview/Clipview.zip"
+    }
+}
